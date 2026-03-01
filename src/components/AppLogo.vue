@@ -1,5 +1,7 @@
 <template>
-  <div class="text-[25px] py-2 font-bold text-[#FF2E8A] tracking-wide ">MiraePlay</div>
+  <div class="logo text-[25px] py-2 font-bold font-sans tracking-wide ">
+    <span class="logo-1">mirae</span><span class="logo-2">play</span>
+  </div>
 </template>
 
 <style lang="css" scoped>
@@ -9,6 +11,18 @@
 
 .neon-cyan {
   box-shadow: 0 0 14px rgba(0, 240, 255, 0.6);
+}
+
+.logo {
+  font-family: 'Poppins';
+}
+
+.logo-1 {
+  color: #FF2E8A
+}
+
+.logo-2 {
+  color: #00F0FF
 }
 
 .gradient-text {

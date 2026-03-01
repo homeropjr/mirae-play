@@ -1,17 +1,25 @@
 <script setup lang="ts">
+import CarrousselRow from '@/components/CarrousselRow.vue';
+import HeroBanner from '@/components/HeroBanner.vue';
+
+const categories = [
+  { id: 1, title: "Category 1" },
+  { id: 2, title: "Category 2" },
+  { id: 3, title: "Category 3" },
+  { id: 4, title: "Category 4" },
+]
+
 </script>
 
 <template>
-  <main style="margin: auto; width: 200px;">
-    <!-- <div class="p-4">
-      <div>Opção 1</div>
-      <div style="margin: auto; font-weight: bold; font-size: 2rem; width: 200px; color:#FF2E8A">
-        <h1 class="color: #fff">MiraPlay</h1>
-      </div>
-      <div style="margin: auto; font-weight: bold; font-size: 2rem; width: 200px; color:#00F0FF">
-        <h1 class="color: #fff">MiraPlay</h1>
-      </div>
-    </div> -->
+  <main>
+    <section>
+      <HeroBanner />
+    </section>
+    <section v-for="category in categories" :key="category.id">
+      <CarrousselRow />
+    </section>
+    <div style="height: 100px;"></div>
   </main>
 </template>
 
