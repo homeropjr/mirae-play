@@ -1,5 +1,5 @@
 <template>
   <div class="h-[80h]">
-    <img src="../assets/images/hero2.webp" alt="" class="w-full object-fill object-center">
+    <img src="../assets/images/echos_of_jupiter.png" alt="" class="w-full object-fill object-center">
   </div>
 </template>
