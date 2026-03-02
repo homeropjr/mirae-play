@@ -10,8 +10,9 @@
 <style lang="css" scoped>
 li {
   cursor: pointer;
-  color: #acacac;
+  color: #fff;
   font-weight: 500;
+
 }
 
 ul li:hover {
